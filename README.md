@@ -19,6 +19,80 @@
 
 ---
 
+## 🎨 UI Design
+
+### Agent Interface — Welcome Screen
+```
+┌──────────────┬─────────────────────────────────────────────┐
+│  💬 Chats    │  🤖 AI Agent                                 │
+│  ─────────── │  Calculator · Web Search · Weather · Code    │
+│     [+]      │─────────────────────────────────────────────│
+│              │                                             │
+│  No          │              🤖                              │
+│  conversations│         AI Agent with Tools                 │
+│  yet         │                                             │
+│              │   I can search the web, calculate,           │
+│  ◀           │   check weather, and run code.               │
+│              │                                             │
+│              │   Try:                                       │
+│              │   [🌤️ Weather in Dhaka]    [🔍 Latest AI    │
+│              │    news] [🧮 Complex math]  [🐍 Fibonacci]  │
+│              │                                             │
+│              ├──────────────────────────────────────────────│
+│              │  [Ask anything — I can search, calculate...] ➤│
+└──────────────┴─────────────────────────────────────────────┘
+```
+
+### Agent Interface — In Action
+```
+┌──────────────┬─────────────────────────────────────────────┐
+│  💬 Chats    │  🤖 AI Agent                                 │
+│  ─────────── │─────────────────────────────────────────────│
+│  📝 Weather  │  👤 What's the weather in Dhaka?              │
+│  in Dhaka    │                                             │
+│              │  🤖 Let me check the current weather...      │
+│  📝 Latest   │                                             │
+│  AI news     │  [🌤️ Weather    input: "Dhaka"     ✅]       │
+│              │                                             │
+│  📝 Fibonacci│  🌤️ Weather in Dhaka, BD                     │
+│              │  • Temperature: 32°C (feels like 35°C)      │
+│  📝 Calculate│  • Condition: ⛅ Partly cloudy                │
+│  compound   │  • Humidity: 68%                              │
+│  interest   │  • Wind Speed: 12 km/h                        │
+│              │                                             │
+│              ├──────────────────────────────────────────────│
+│              │  [Ask anything...]                        ➤ │
+└──────────────┴─────────────────────────────────────────────┘
+```
+
+### Tool Execution Bar
+```
+┌──────────────────────────────────────────────────────────┐
+│  🧮 Calculator  "850 * 0.15"  ✅                         │
+│  🔍 Web Search  "latest AI news 2024"  ✅                 │
+│  🌤️ Weather     "Dhaka"  ✅                               │
+│  🐍 Code        "fibonacci(20)"  ✅                       │
+└──────────────────────────────────────────────────────────┘
+```
+
+### Design System
+
+| Element | Style |
+|---------|-------|
+| **Background** | Dark `#0f172a` |
+| **Sidebar** | `#1e293b` conversation list |
+| **User Message** | Indigo `#6366f1` right |
+| **Agent Message** | `#1e293b` left with markdown |
+| **Tool Steps** | Pills `#1e293b` with tool emoji + status |
+| **Tool Running** | Blue border + spinner `⏳` |
+| **Tool Done** | Green border + `✅` checkmark |
+| **Example Prompts** | Pill buttons `#1e293b` hover glow |
+| **Code Blocks** | `#0f172a` bg, `#a5b4fc` text |
+| **Links** | `#a5b4fc` underlined |
+| **Typing** | 3-dot bounce animation |
+
+---
+
 ## ✨ Features
 
 - 🧮 **Calculator** — Safe math evaluation (sin, cos, sqrt, factorial, etc.)
